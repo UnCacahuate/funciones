@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cajas.css">
+    <title>Cajas</title>
+</head>
+<body>
+    
+    <menu class="button-container">
+        <a href="pintar.html">
+            <button id="botonPintar">
+                <div><img src="../img/color-palette.png" alt=""></div>
+                <p> PINTAR</p>
+            </button>
+        </a>
+        <a href="4-colores.html">
+            <button id="botonColores">
+                <div><img src="../img/wheel.png" alt=""></div>
+                <p> 4 COLORES</p>
+            </button>
+        </a>
+        <button id="botonCajas">
+            <div><img src="../img/palette.png" alt=""></div>
+            <p> CAJA COLORES</p>
+        </button>   
+    </menu>
+    <main>
+        <p>En esta ventana podras presionar las teclas A,S,D para cambiar el color de la caja central. Y las teclas Q,W,E para crear o eliminar otras cajas de colores.</p>
+        <section id="contenedorCajas">
+            <div id="cajaGrande"></div>
+        </section>
+
+    </main>
+
+    <script src="https://kit.fontawesome.com/5bcaf189f3.js" crossorigin="anonymous"></script>
+    <script src="../js/cajas.js">
+    </script>
+</body>
+</html>

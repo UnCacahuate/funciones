@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: rgb(0, 164, 173);
+}
+
+body{
+    height: 100vh;
+    background: radial-gradient(circle at top left, rgb(32, 33, 40), rgb(0, 0, 0))
+}
+
+.cuerpo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.encabezado{
+    font-family: "figtree";
+    text-align: center;
+    width: 650px;
+}
+
+.encabezado h1{
+    color: aquamarine;
+}
+
+.encabezado p{
+    font-weight: 300;
+    font-style: italic;
+    font-size: 1.5rem;
+
+}
+
+.button-container{
+    display: flex;
+    justify-content: center;
+    gap: 5rem;
+}
+
+.button-container button{
+    display: flex;
+    flex-direction: column;
+    height: 180px;
+    width: 160px;
+    background-color: transparent;
+    border-radius: 1rem;
+    border-color: rgba(127, 255, 212, 0.112);
+    border-width: 0.5em;
+    font-family: "archivo black";
+}
+
+.button-container button:hover{
+    background-color: rgba(127, 255, 212, 0.049);
+    cursor: pointer;
+}
+
+.button-container button div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 70%;
+    margin: 0.5rem;
+}
+
+.button-container button div img{
+    width: 60%;
+}
+
+.button-container button p{
+    font-size: 1.1rem;
+    padding-bottom: 0.6rem;
+}
